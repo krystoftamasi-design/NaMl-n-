@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF jako obrázek</title>
+    <style>
+        /* Aplikujeme skrytí na HTML i BODY zároveň */
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-color: rgb(224, 202, 172);
+            
+            /* Skrytí pro Firefox */
+            scrollbar-width: none;
+            
+            /* Skrytí pro IE a starý Edge */
+            -ms-overflow-style: none;
+        }
+
+        /* Skrytí pro Chrome, Safari a nový Edge */
+        html::-webkit-scrollbar,
+        body::-webkit-scrollbar {
+            display: none;
+            width: 0 !important;
+            height: 0 !important;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block; /* Odstraní mezeru pod obrázkem */
+        }
+    </style>
+</head>
+<body>
+
+    <img src="web new.jpg" alt="PDF stránka">
+
+</body>
+</html>
